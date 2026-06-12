@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alvina's Heart</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#FFE6E9;
+    font-family:"Times New Roman", serif;
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    color:#FF2E4D;
+    font-style:italic;
+    font-size:3rem;
+}
+
+button{
+    padding:12px 35px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.yes{
+    background:#FF8A9B;
+    color:white;
+}
+
+.no{
+    background:#FF2E4D;
+    color:white;
+}
+
+#error{
+    margin-top:20px;
+    color:#FF2E4D;
+    font-size:22px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Do you want to dive into Alvina's heart?</h1>
+
+    <button class="yes"
+        onclick="window.location.href='gallery.html'">
+        Yes
+    </button>
+
+    <button class="no"
+        onclick="showError()">
+        No
+    </button>
+
+    <div id="error"></div>
+</div>
+
+<script>
+function showError(){
+    document.getElementById("error").innerHTML =
+    "Don't be mean! Click Yes!";
+}
+</script>
+
+</body>
+</html>

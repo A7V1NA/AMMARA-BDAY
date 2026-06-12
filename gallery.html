@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oops...</title>
+
+<style>
+
+body{
+    margin:0;
+    min-height:100vh;
+    background:#FFE6E9;
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:50px 20px;
+    box-sizing:border-box;
+    overflow-x:hidden;
+}
+
+/* Decorative Shapes */
+
+body::before,
+body::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    background:#FF8A9B;
+    opacity:0.25;
+    z-index:0;
+}
+
+body::before{
+    width:350px;
+    height:350px;
+    top:-100px;
+    left:-100px;
+}
+
+body::after{
+    width:250px;
+    height:250px;
+    bottom:-80px;
+    right:-80px;
+}
+
+.shape{
+    position:absolute;
+    background:#FF8A9B;
+    opacity:0.20;
+    z-index:0;
+}
+
+.shape1{
+    width:120px;
+    height:120px;
+    border-radius:20px;
+    transform:rotate(25deg);
+    top:15%;
+    left:10%;
+}
+
+.shape2{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    top:65%;
+    left:15%;
+}
+
+.shape3{
+    width:140px;
+    height:140px;
+    border-radius:30px;
+    transform:rotate(-20deg);
+    top:20%;
+    right:12%;
+}
+
+.shape4{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    bottom:15%;
+    right:20%;
+}
+
+/* Heading */
+
+.title{
+    color:#FF2E4D;
+    font-family:"Times New Roman", serif;
+    font-style:italic;
+    font-size:4rem;
+    margin-bottom:10px;
+    text-align:center;
+    z-index:2;
+}
+
+.subtitle{
+    color:#FF2E4D;
+    font-family:"Times New Roman", serif;
+    font-style:italic;
+    font-size:1.8rem;
+    margin-bottom:30px;
+    text-align:center;
+    z-index:2;
+}
+
+/* Letter Box */
+
+.letter-box{
+    width:90%;
+    max-width:850px;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.12);
+    z-index:2;
+    font-family:"Times New Roman", serif;
+    color:#444;
+    line-height:1.9;
+    font-size:1.15rem;
+}
+
+.signature{
+    margin-top:30px;
+}
+
+@media(max-width:700px){
+
+    .title{
+        font-size:2.7rem;
+    }
+
+    .subtitle{
+        font-size:1.3rem;
+    }
+
+    .letter-box{
+        padding:25px;
+        font-size:1rem;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+<div class="shape shape3"></div>
+<div class="shape shape4"></div>
+
+<div class="title">Oops!</div>
+<div class="subtitle">It's a heartfelt letter to Ammara...</div>
+
+<div class="letter-box">
+
+<p>
+A very, very happy 16th to you.
+</p>
+
+<p>
+I've got so many things I'd say, half of which would be showering you with love, and the other half just brain-dead things, but I'll save those for the letters and cards you're used to getting from me.
+</p>
+
+<p>
+I want you to know that I'm so thankful for your existence as a whole, and I love you so, so much. There is not a SINGLE person who could replace you in my life. I'm thankful to Richa Ma'am for ever introducing you to me, and I'm thankful to you for keeping this friendship we've got.
+</p>
+
+<p>
+I hope you're able to find what you like, and keep moving forward towards it with all you've got. I really, really believe that you can achieve anything you set your heart on, and wallahi do I make dua for you every chance I get.
+</p>
+
+<p>
+You're one of my biggest inspirations, even though you don't think so highly of yourself, and I'm super proud of you, if you aren't of yourself. I know that you're going to make it big, and I'm your biggest supporter EVER.
+</p>
+
+<p>
+Whenever I start writing things like these, I get so overwhelmed by positive emotions.
+</p>
+
+<p>
+When (not if) you do make it, I'll be fangirling from the sidelines, in sha Allah.
+</p>
+
+<p>
+I love you loads, enjoy your day!
+</p>
+
+<p>
+(Written with punctuated and grammatically correct English, by the way.)
+</p>
+
+<div class="signature">
+Yours,<br>
+Alvina
+</div>
+
+</div>
+
+</body>
+</html>
